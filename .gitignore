@@ -1,0 +1,24 @@
+# Secrets and credentials
+.env
+*.pem
+*.key
+*.crt
+
+# Python environment and cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Logs and database backups
+*.log
+*.dump
+*.backup
+*_backup.sql
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
